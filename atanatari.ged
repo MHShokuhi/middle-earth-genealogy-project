@@ -1,5 +1,5 @@
 0 HEAD
-1 SOUR http://github.com/RobSis/middle-earth-genealogy-project
+1 SOUR http://github.com/MHShokuhi/middle-earth-genealogy-project
 2 NAME Middle-Earth Genealogy Project
 1 SUBM @SUBM@
 1 FILE atanatari.ged
@@ -313,7 +313,7 @@
 1 SEX M
 1 BIRT
 2 TYPE FA
-2 DATE 417
+2 DATE 418
 1 DEAT
 2 TYPE FA
 2 DATE 472
@@ -692,7 +692,7 @@
 1 SEX F
 1 BIRT
 2 TYPE FA
-2 DATE 419
+2 DATE 420
 1 NATI man
 1 FAMC @F26@
 1 FAMS @F2@
@@ -722,7 +722,7 @@
 2 PLAC Ladros
 1 DEAT
 2 TYPE FA
-2 DATE 500
+2 DATE 501
 2 PLAC Cabed Naeramarth
 1 NATI man
 1 TITL Lady of Dor-lómin
@@ -752,7 +752,7 @@
 2 DATE 419
 1 DEAT
 2 TYPE FA
-2 DATE 456
+2 DATE 455
 2 PLAC Eithel Sirion
 1 NATI man
 1 FAMC @F16@
@@ -1097,4 +1097,61 @@
 1 CHIL @I8f032faa09@
 0 @SUBM@ SUBM
 1 NAME root
+0 @I44659d2ac7@ INDI
+1 NAME Gorlim
+1 SEX M
+1 NATI man
+1 FAMC @F4894dcd64f@
+0 @I219458fec7@ INDI
+1 NAME Eilinel
+1 SEX F
+1 NATI man
+0 @Ie9ceef53e6@ INDI
+1 NAME Angrim
+1 SEX M
+1 NATI man
+1 FAMS @F4894dcd64f@
+0 @I4d84d5e615@ INDI
+1 NAME Dagnir
+1 SEX M
+1 NATI man
+0 @Ib889f03da1@ INDI
+1 NAME Radhruin
+1 SEX M
+1 NATI man
+0 @I0d8d1289ef@ INDI
+1 NAME Dairuin
+1 SEX M
+1 NATI man
+0 @I62dd751ca3@ INDI
+1 NAME Arthad
+1 SEX M
+1 NATI man
+0 @I0ae646ff34@ INDI
+1 NAME Hathaldir
+1 SEX M
+1 NATI man
+1 DEAT
+2 TYPE FA
+2 DATE 460
+0 @I0ae1725afd@ INDI
+1 NAME Indor
+1 SEX M
+1 NATI man
+1 FAMS @Fdc40892941@
+0 @I9ca47295bc@ INDI
+1 NAME Aerin
+1 SEX F
+1 NATI man
+1 FAMC @Fdc40892941@
+0 @I8c0c808a3a@ INDI
+1 NAME Glirhuin
+1 SEX M
+1 NATI man
+0 @F4894dcd64f@ FAM
+1 HUSB @Ie9ceef53e6@
+1 CHIL @I44659d2ac7@
+0 @Fdc40892941@ FAM
+1 HUSB @I0ae1725afd@
+1 CHIL @I9ca47295bc@
 0 TRLR

@@ -1,21 +1,11 @@
-# Middle-Earth Genealogy Project
+# Middle-Earth Genealogy Project [AMENDED]
 
-The aim of this project is to create free genealogy data from
-all the family trees mentioned in Tolkien's legendarium.
+See the original [README](./SOURCE-README.md) for license and more information.
 
-The format used is GEDCOM v5.5.1.
+This is a fork of [RobSis/middle-earth-genealogy-project](https://github.com/RobSis/middle-earth-genealogy-project) with added +100 characters and more details.
 
-## Structure
+Check [CHANGELOG](./CHANGELOG.md) for any changes to the original material.
 
-The project is structured into five parts
+## License
 
-* `atanatari.ged` - *Fathers of Men*, Three Houses of Edain
-* `atani.ged` - Men of Second & Third Age
-* `eldar.ged` - Elves and half-elves
-* `casari.ged` - Dwarves
-* `periandi.ged` - Hobbits
-* `arda.ged` - Everything merged together
-
-## Licence
-
-[Creative Commons BY-SA 4.0](http://creativecommons.org/licenses/by-sa/4.0/)
+[Creative Commons BY-SA 4.0](http://creativecommons.org/licenses/by-sa/4.0/) (Same as upstream)

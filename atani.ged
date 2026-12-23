@@ -1,5 +1,5 @@
 0 HEAD
-1 SOUR http://github.com/RobSis/middle-earth-genealogy-project
+1 SOUR http://github.com/MHShokuhi/middle-earth-genealogy-project
 2 NAME Middle-Earth Genealogy Project
 1 SUBM @SUBM@
 1 FILE atani.ged
@@ -166,7 +166,7 @@
 1 SEX M
 1 BIRT
 2 TYPE TA
-2 DATE 2696
+2 DATE 2693
 1 DEAT
 2 TYPE TA
 2 DATE 2848
@@ -1060,6 +1060,7 @@
 1 NAME Ivorwen
 1 SEX F
 1 NATI arnorian
+1 FAMC @F5a9c068643@
 1 FAMS @F5@
 0 @I30cfdcdb40@ INDI
 1 NAME Brytta
@@ -2168,7 +2169,7 @@
 2 TYPE FoA
 2 DATE 120
 2 PLAC Gondor
-1 NATI elf
+1 NATI man
 1 TITL 16th Chieftain of the Dúnedain
 1 TITL 1st High King of the Reunited Kingdom
 1 FAMC @F9@
@@ -2365,7 +2366,7 @@
 1 SEX F
 1 DEAT
 2 TYPE TA
-2 DATE 1344
+2 DATE 1332
 2 PLAC Gondor
 1 NATI man
 1 TITL Queen of Gondor
@@ -2610,6 +2611,7 @@
 1 FAMC @F54@
 0 @Ib9e2b7d076@ INDI
 1 NAME Háma
+1 TITL Son of Helm
 1 NAME Háma (son of Helm)
 1 SEX M
 1 DEAT
@@ -2885,7 +2887,7 @@
 2 DATE 1864
 1 DEAT
 2 TYPE TA
-2 DATE 1975
+2 DATE 1974
 2 PLAC Icebay of Forochel
 1 NATI arnorian
 1 TITL 15th King of Arthedain
@@ -3718,6 +3720,7 @@
 0 @F127@ FAM
 1 HUSB @Ibd93f2232b@
 1 CHIL @I2f1a19572e@
+1 CHIL @Iaf51f9ba6b@
 0 @F29@ FAM
 1 HUSB @I501a8ea4cf@
 1 CHIL @I6352213db0@
@@ -4043,4 +4046,494 @@
 1 CHIL @I3f16e4e06d@
 0 @SUBM@ SUBM
 1 NAME root
+0 @Iab6c10ad16@ INDI
+1 NAME Minohtar
+1 SEX M
+1 NATI gondorian
+1 DEAT
+2 TYPE TA
+2 DATE 1944
+0 @Ibbdfd61aab@ INDI
+1 NAME Fréca
+1 SEX M
+1 NATI rohirrim
+1 DEAT
+2 TYPE TA
+2 DATE 2754
+1 FAMS @F35868211f4@
+0 @Id82dffb85f@ INDI
+1 NAME Wulf
+1 SEX M
+1 NATI rohirrim
+1 FAMC @F35868211f4@
+0 @I928e98fe38@ INDI
+1 NAME Adrahil I
+1 SEX M
+1 NATI gondorian
+0 @Ie945fb1e5c@ INDI
+1 NAME Bard II
+1 SEX M
+1 NATI man
+1 FAMC @Fe044bfd3ad@
+0 @Ia322d71636@ INDI
+1 NAME Brand
+1 SEX M
+1 NATI man
+1 DEAT
+2 TYPE TA
+2 DATE 3019
+1 FAMC @Fc6f76cfd84@
+1 FAMS @Fe044bfd3ad@
+0 @I35af090b36@ INDI
+1 NAME Bain
+1 SEX M
+1 NATI man
+1 DEAT
+2 TYPE TA
+2 DATE 3007
+1 FAMC @F66f3fc18b4@
+1 FAMS @Fc6f76cfd84@
+0 @I3e48b63cbf@ INDI
+1 NAME Bard I
+1 SEX M
+1 NATI man
+1 DEAT
+2 TYPE TA
+2 DATE 2977
+1 FAMS @F66f3fc18b4@
+0 @I53350c2e4e@ INDI
+1 NAME Girion
+1 SEX M
+1 NATI man
+1 DEAT
+2 TYPE TA
+2 DATE 2770
+0 @Ie572807e8e@ INDI
+1 NAME Grimbeorn
+1 SEX M
+1 NATI man
+1 FAMC @F5ed163fa5b@
+0 @If597a208d9@ INDI
+1 NAME Bór
+1 SEX M
+1 NATI man
+1 DEAT
+2 TYPE FA
+2 DATE 472
+1 FAMS @F6de7f67767@
+0 @Ia92bcdad5c@ INDI
+1 NAME Borlad
+1 SEX M
+1 NATI man
+1 DEAT
+2 TYPE FA
+2 DATE 472
+1 FAMC @F6de7f67767@
+0 @Iefc051564a@ INDI
+1 NAME Borthand
+1 SEX M
+1 NATI man
+1 DEAT
+2 TYPE FA
+2 DATE 472
+1 FAMC @F6de7f67767@
+0 @I8008cbee6f@ INDI
+1 NAME Borlach
+1 SEX M
+1 NATI man
+1 DEAT
+2 TYPE FA
+2 DATE 472
+1 FAMC @F6de7f67767@
+0 @I354e1844ae@ INDI
+1 NAME Beorn
+1 SEX M
+1 NATI man
+1 FAMS @F5ed163fa5b@
+0 @Ibb27531a41@ INDI
+1 NAME Aerandir
+1 SEX M
+1 NATI man
+0 @I4afadc3f0c@ INDI
+1 NAME Erellont
+1 SEX M
+1 NATI man
+0 @Ie92484d08e@ INDI
+1 NAME Falathar
+1 SEX M
+1 NATI man
+0 @I5cb2443810@ INDI
+1 NAME Aghan
+1 SEX M
+1 NATI man
+0 @I95e71e94ab@ INDI
+1 NAME Ghân-buri-Ghân
+1 SEX M
+1 NATI man
+1 FAMC @Fd853959b64@
+0 @I38d22e8d41@ INDI
+1 NAME Anborn
+1 SEX M
+1 NATI gondorian
+0 @Ibbe9771b28@ INDI
+1 NAME Andróg
+1 SEX M
+1 DEAT
+2 TYPE FA
+2 DATE 489
+2 PLAC Amon Rûdh
+1 NATI man
+1 FAMS @Fb210b0a712@
+0 @Iaa22ac9191@ INDI
+1 NAME Andvír
+1 SEX M
+1 NATI man
+1 FAMC @Fb210b0a712@
+0 @I9a44c6a827@ INDI
+1 NAME Angbor
+1 SEX M
+1 NATI gondorian
+0 @I77f3326c1d@ INDI
+1 NAME Asgon
+1 SEX M
+1 NATI man
+0 @I63e72a787b@ INDI
+1 NAME Dúnhere
+1 SEX M
+1 NATI rohirrim
+1 DEAT
+2 TYPE TA
+2 DATE 3019
+0 @I721755f0b0@ INDI
+1 NAME Guthláf
+1 SEX M
+1 NATI rohirrim
+0 @I195fbcfcb3@ INDI
+1 NAME Gálmód
+1 SEX M
+1 NATI rohirrim
+1 FAMS @F402ab738c1@
+0 @Ib52af372e8@ INDI
+1 NAME Gríma
+1 SEX M
+1 NATI rohirrim
+1 FAMC @F402ab738c1@
+0 @I7c46019b28@ INDI
+1 NAME Gárulf
+1 SEX M
+1 NATI rohirrim
+0 @Idfa6f6159c@ INDI
+1 NAME Grimbold
+1 SEX M
+1 NATI rohirrim
+0 @Ia48538abc5@ INDI
+1 NAME Grim
+1 SEX M
+1 NATI rohirrim
+0 @Ie949772e95@ INDI
+1 NAME Gamling
+1 SEX M
+1 NATI rohirrim
+0 @I14a6450598@ INDI
+1 NAME Gléowine
+1 SEX M
+1 NATI rohirrim
+0 @I90bf4250a7@ INDI
+1 NAME Erkenbrand
+1 SEX M
+1 NATI rohirrim
+0 @I5c637ee6f6@ INDI
+1 NAME Ceorl
+1 SEX M
+1 NATI rohirrim
+0 @I5560c630ac@ INDI
+1 NAME Horn
+1 SEX M
+1 NATI rohirrim
+0 @Ibbcc44f1ba@ INDI
+1 NAME Éothain
+1 SEX M
+1 NATI rohirrim
+0 @Ie79915522e@ INDI
+1 NAME Mablung
+1 TITL Ranger of Ithilien
+1 SEX M
+1 NATI gondorian
+0 @I679c8c7479@ INDI
+1 NAME Damrod
+1 SEX M
+1 NATI gondorian
+0 @Ia21a780137@ INDI
+1 NAME Urthel
+1 SEX M
+1 NATI man
+1 DEAT
+2 TYPE FA
+2 DATE 460
+0 @I8f6b931bba@ INDI
+1 NAME Ulfang
+1 SEX M
+1 NATI man
+1 FAMS @F0f2ef10d01@
+0 @Ib6715c40bc@ INDI
+1 NAME Ulfast
+1 SEX M
+1 NATI man
+1 FAMC @F0f2ef10d01@
+0 @I6e188bbd2b@ INDI
+1 NAME Ulwarth
+1 SEX M
+1 NATI man
+1 FAMC @F0f2ef10d01@
+0 @Iee1f403d92@ INDI
+1 NAME Uldor
+1 SEX M
+1 NATI man
+1 FAMC @F0f2ef10d01@
+0 @I34533b9d88@ INDI
+1 NAME Halbarad
+1 SEX M
+1 NATI numenorean
+1 DEAT
+2 TYPE TA
+2 DATE 3019
+0 @Ie457ae582b@ INDI
+1 NAME Forlong
+1 SEX M
+1 NATI gondorian
+1 DEAT
+2 TYPE TA
+2 DATE 3019
+0 @Iff6a0e34b6@ INDI
+1 NAME Hirluin
+1 SEX M
+1 NATI gondorian
+1 DEAT
+2 TYPE TA
+2 DATE 3019
+0 @Ie4fc0b4be7@ INDI
+1 NAME Golasgil
+1 SEX M
+1 NATI gondorian
+0 @I1a11764c89@ INDI
+1 NAME Ioreth
+1 SEX F
+1 NATI gondorian
+0 @Iae7b98b65d@ INDI
+1 NAME Hirgon
+1 SEX M
+1 NATI gondorian
+1 DEAT
+2 TYPE TA
+2 DATE 3019
+0 @Ie2c856c3d8@ INDI
+1 NAME Ingold
+1 SEX M
+1 NATI gondorian
+0 @Id834a83c8b@ INDI
+1 NAME Findegil
+1 SEX M
+1 NATI gondorian
+0 @If7a0461d84@ INDI
+1 NAME Targon
+1 SEX M
+1 NATI gondorian
+0 @Ib2acfe93db@ INDI
+1 NAME Húrin
+1 TITL of Emyn Arnen
+1 SEX M
+1 NATI gondorian
+0 @I7f8eb869ba@ INDI
+1 NAME Ulbar
+1 SEX M
+1 NATI numenorean
+1 FAMS @F7917e69271@
+0 @I9c136caae8@ INDI
+1 NAME Îbal
+1 SEX M
+1 NATI numenorean
+1 FAMC @F7917e69271@
+0 @I9204536eaa@ INDI
+1 NAME Henderch
+1 SEX M
+1 NATI man
+0 @I1d8db41852@ INDI
+1 NAME Dorlas
+1 SEX M
+1 NATI man
+1 DEAT
+2 TYPE FA
+2 DATE 499
+1 FAMS @F481bf38603@
+0 @I62df74d5ce@ INDI
+1 NAME Avranc
+1 SEX M
+1 NATI man
+1 FAMC @F481bf38603@
+0 @I4e25178d1a@ INDI
+1 NAME Wídfara
+1 SEX M
+1 NATI rohirrim
+0 @I8d188c6975@ INDI
+1 NAME Master of Lake-town
+1 SEX M
+1 NATI man
+0 @Ifa268a39d2@ INDI
+1 NAME Witch-king
+1 NAME Witch-lord of Angmar
+1 NAME Lord of the Nazgûl
+1 NAME Lord of Morgul
+1 NAME Black Captain
+1 SEX M
+1 NATI man
+1 BIRT
+2 TYPE SA
+2 DATE 1800
+1 DEAT
+2 TYPE TA
+2 DATE 3019
+0 @Ifea76b6eaf@ INDI
+1 NAME Herumor
+1 SEX M
+1 NATI numenorean
+0 @Id030ad3c4d@ INDI
+1 NAME Fuinur
+1 SEX M
+1 NATI numenorean
+0 @I3b8e94d0a6@ INDI
+1 NAME Brodda
+1 NAME the Incomer
+1 SEX M
+1 NATI man
+1 DEAT
+2 TYPE FA
+2 DATE 495
+0 @Ib24f652af1@ INDI
+1 NAME Gildor
+1 SEX M
+1 NATI man
+1 DEAT
+2 TYPE FA
+2 DATE 460
+0 @I63e8bde003@ INDI
+1 NAME Barliman Butterbur
+1 SEX M
+1 NATI man
+0 @Ifc747090a8@ INDI
+1 NAME Bill Ferny
+1 SEX M
+1 NATI man
+0 @I47787fdb76@ INDI
+1 NAME Elfhelm
+1 SEX M
+1 NATI rohirrim
+0 @I8f094dbe7b@ INDI
+1 NAME Déorwine
+1 SEX M
+1 NATI rohirrim
+1 DEAT
+2 TYPE TA
+2 DATE 3019
+0 @I08cc067527@ INDI
+1 NAME Ragnor
+1 SEX M
+1 NATI man
+0 @Ia7692f9e22@ INDI
+1 NAME Mouth of Sauron
+1 NAME Lieutenant of the Tower of Barad-dûr
+1 NAME Messenger of Mordor
+1 SEX M
+1 NATI numenorean
+0 @I394d612e15@ INDI
+1 NAME Gothmog of Morgul
+1 NAME Gothmog
+1 NAME Lieutenant of Morgul
+1 SEX M
+1 NATI unknown
+0 @If47c053c94@ INDI
+1 NAME King of the Dead
+1 NAME King of the Mountains
+1 SEX M
+1 NATI man
+0 @Ie2e850a1a3@ INDI
+1 NAME Ohtar
+1 SEX M
+1 NATI numenorean
+0 @If11a6bfe74@ INDI
+1 NAME Ghân
+1 SEX M
+1 NATI man
+1 FAMS @Fd853959b64@
+0 @F35868211f4@ FAM
+1 HUSB @Ibbdfd61aab@
+1 CHIL @Id82dffb85f@
+0 @Fe044bfd3ad@ FAM
+1 HUSB @Ia322d71636@
+1 CHIL @Ie945fb1e5c@
+0 @Fc6f76cfd84@ FAM
+1 HUSB @I35af090b36@
+1 CHIL @Ia322d71636@
+0 @F66f3fc18b4@ FAM
+1 HUSB @I3e48b63cbf@
+1 CHIL @I35af090b36@
+0 @F5ed163fa5b@ FAM
+1 HUSB @I354e1844ae@
+1 CHIL @Ie572807e8e@
+0 @F6de7f67767@ FAM
+1 HUSB @If597a208d9@
+1 CHIL @Ia92bcdad5c@
+1 CHIL @Iefc051564a@
+1 CHIL @I8008cbee6f@
+0 @Fd853959b64@ FAM
+1 HUSB @If11a6bfe74@
+1 CHIL @I95e71e94ab@
+0 @Fb210b0a712@ FAM
+1 HUSB @Ibbe9771b28@
+1 CHIL @Iaa22ac9191@
+0 @F402ab738c1@ FAM
+1 HUSB @I195fbcfcb3@
+1 CHIL @Ib52af372e8@
+0 @F0f2ef10d01@ FAM
+1 HUSB @I8f6b931bba@
+1 CHIL @Ib6715c40bc@
+1 CHIL @I6e188bbd2b@
+1 CHIL @Iee1f403d92@
+0 @F7917e69271@ FAM
+1 HUSB @I7f8eb869ba@
+1 CHIL @I9c136caae8@
+0 @F481bf38603@ FAM
+1 HUSB @I1d8db41852@
+1 CHIL @I62df74d5ce@
+0 @Iebe86a32fc@ INDI
+1 NAME Háma
+1 TITL Doorward of Théoden
+1 SEX M
+1 NATI rohirrim
+0 @I42ba9da439@ INDI
+1 NAME Gilbarad
+1 SEX M
+1 NATI arnorian
+1 FAMS @F5a9c068643@
+0 @I5a2d6982e5@ INDI
+1 NAME Ciryatur
+1 SEX M
+1 NATI numenorean
+1 TITL Admiral of Númenor
+0 @Iaf51f9ba6b@ INDI
+1 NAME Borlas
+1 SEX M
+1 NATI gondorian
+1 FAMC @F127@
+1 FAMS @Fcbe0f23894@
+0 @Ie75cfefc10@ INDI
+1 NAME Berelach
+1 SEX M
+1 NATI gondorian
+1 FAMC @Fcbe0f23894@
+0 @F5a9c068643@ FAM
+1 HUSB @I42ba9da439@
+1 CHIL @I0c3d296316@
+0 @Fcbe0f23894@ FAM
+1 HUSB @Iaf51f9ba6b@
+1 CHIL @Ie75cfefc10@
 0 TRLR

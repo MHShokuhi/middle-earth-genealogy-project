@@ -1,5 +1,5 @@
 0 HEAD
-1 SOUR http://github.com/RobSis/middle-earth-genealogy-project
+1 SOUR http://github.com/MHShokuhi/middle-earth-genealogy-project
 2 NAME Middle-Earth Genealogy Project
 1 SUBM @SUBM@
 1 FILE eldar.ged
@@ -59,6 +59,7 @@
 1 NATI elf
 1 TITL Lothlórien
 1 FAMS @F9@
+1 FAMC @F27@
 0 @I027bc7123e@ INDI
 1 NAME Írimë
 1 SEX F
@@ -122,10 +123,10 @@
 1 FAMC @F11@
 0 @I9dcadb9a70@ INDI
 1 NAME Legolas
-1 NAME Legolas (elf of Gondolin)
 1 NAME Laiqalassë
 1 SEX M
 1 NATI elf
+1 TITL Elf of Gondolin
 0 @Ifd9f5fbc6d@ INDI
 1 NAME Celebrían
 1 SEX F
@@ -311,7 +312,8 @@
 2 DATE 1050
 2 PLAC Cuiviénen
 1 NATI elf
-1 TITL High King of all the Elves;<br/>King of the Vanyar
+1 TITL High King of all the Elves; King of the Vanyar
+1 FAMS @F393988cdb2@
 0 @I376728ef14@ INDI
 1 NAME Lúthien
 1 NAME Tinúviel
@@ -459,7 +461,7 @@
 2 TYPE FoA
 2 DATE 120
 2 PLAC Gondor
-1 NATI elf
+1 NATI man
 1 TITL Chieftains of the Dúnedain
 1 TITL Reunited Kingdom
 1 FAMS @F19@
@@ -470,7 +472,7 @@
 1 SEX M
 1 DEAT
 2 TYPE FA
-2 DATE 490
+2 DATE 489
 2 PLAC Taur-nu-Fuin
 1 NATI elf
 0 @I73b73ad84b@ INDI
@@ -663,7 +665,7 @@
 2 PLAC Cuiviénen
 1 DEAT
 2 TYPE FA
-2 DATE 502
+2 DATE 503
 2 PLAC Menegroth
 1 NATI elf
 1 TITL King of Doriath
@@ -779,7 +781,6 @@
 1 NAME Aegnor
 1 NAME Ambaráto
 1 NAME Aikanáro
-1 NAME Amilessë
 1 SEX M
 1 DEAT
 2 TYPE FA
@@ -855,6 +856,7 @@
 1 FAMC @F32@
 0 @I94e16351f0@ INDI
 1 NAME Rúmil
+1 TITL Sage of Valinor
 1 NAME Rúmil (elf of Tirion)
 1 NAME Elf-sage of Valinor
 1 SEX M
@@ -1017,6 +1019,7 @@
 0 @F33@ FAM
 1 HUSB @If1b3e667f6@
 1 CHIL @I5a21838ced@
+1 CHIL @Id074588f5a@
 0 @F32@ FAM
 1 HUSB @I4ac6545568@
 1 CHIL @Ib2fe204600@
@@ -1071,9 +1074,120 @@
 0 @F27@ FAM
 1 HUSB @I73b73ad84b@
 1 CHIL @I3646ac6f82@
+1 CHIL @I00df300513@
 0 @F21@ FAM
 1 HUSB @Ic423d7f393@
 1 CHIL @I112b1a9ac3@
 0 @SUBM@ SUBM
 1 NAME root
+0 @I841ebfba3b@ INDI
+1 NAME Galador
+1 SEX M
+1 NATI half-elf
+1 BIRT
+2 TYPE TA
+2 DATE 2004
+1 DEAT
+2 TYPE TA
+2 DATE 2129
+1 FAMC @Fdbe1b503e0@
+0 @I7a378c268e@ INDI
+1 NAME Gilmith
+1 SEX F
+1 BIRT
+2 TYPE TA
+2 DATE est 2000
+1 NATI half-elf
+1 FAMC @Fdbe1b503e0@
+0 @I0239eca036@ INDI
+1 NAME Mithrellas
+1 SEX F
+1 NATI elf
+1 FAMS @Fdbe1b503e0@
+0 @Ic4e3056a79@ INDI
+1 NAME Orophin
+1 SEX M
+1 NATI elf
+0 @Id074588f5a@ INDI
+1 NAME Gelmir
+1 TITL Son of Guilin
+1 SEX M
+1 NATI elf
+1 FAMC @F33@
+0 @I513225419b@ INDI
+1 NAME Lindir
+1 SEX M
+1 NATI elf
+0 @Ie43b91794a@ INDI
+1 NAME Erestor
+1 SEX M
+1 NATI elf
+0 @I2e52510e03@ INDI
+1 NAME Galdor
+1 TITL of the Havens
+1 SEX M
+1 NATI elf
+0 @I6a9f52e695@ INDI
+1 NAME Duilin
+1 TITL of Gondolin
+1 SEX M
+1 NATI elf
+0 @I57f978fb06@ INDI
+1 NAME Annael
+1 SEX M
+1 NATI elf
+0 @Id4edca598e@ INDI
+1 NAME Gelmir
+1 TITL Messenger of Círdan
+1 SEX M
+1 NATI elf
+0 @I63a3851218@ INDI
+1 NAME Gildor Inglorion
+1 SEX M
+1 NATI elf
+0 @I799bd397fc@ INDI
+1 NAME Edrahil
+1 SEX M
+1 NATI elf
+0 @Fdbe1b503e0@ FAM
+1 HUSB @I0239eca036@
+1 CHIL @I841ebfba3b@
+1 CHIL @I7a378c268e@
+0 @I9e46de6ba0@ INDI
+1 NAME Rúmil
+1 TITL Elf of Lórien
+1 SEX M
+1 NATI elf
+0 @I2982c34ea5@ INDI
+1 NAME Salgant
+1 TITL Lord of the House of the Harp
+1 SEX M
+1 NATI elf
+0 @I97c4212155@ INDI
+1 NAME Rog
+1 TITL Lord of the House of the Hammer of Wrath
+1 SEX M
+1 NATI elf
+0 @I1a95a205fd@ INDI
+1 NAME Ingwion
+1 SEX M
+1 NATI elf
+1 FAMC @F393988cdb2@
+0 @I4401e9cb7b@ INDI
+1 NAME Nurwë
+1 SEX M
+1 NATI elf
+1 TITL Chieftain of the Avari
+0 @I2d69d18076@ INDI
+1 NAME Morwë
+1 SEX M
+1 NATI elf
+1 TITL Chieftain of the Avari
+0 @Ifc82004269@ INDI
+1 NAME Quennar
+1 SEX M
+1 NATI elf
+0 @F393988cdb2@ FAM
+1 HUSB @I5fa8afc7c1@
+1 CHIL @I1a95a205fd@
 0 TRLR

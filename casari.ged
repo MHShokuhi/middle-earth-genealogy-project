@@ -1,5 +1,5 @@
 0 HEAD
-1 SOUR http://github.com/RobSis/middle-earth-genealogy-project
+1 SOUR http://github.com/MHShokuhi/middle-earth-genealogy-project
 2 NAME Middle-Earth Genealogy Project
 1 SUBM @SUBM@
 1 FILE casari.ged
@@ -520,6 +520,7 @@
 1 TITL King of Durin's Folk
 1 TITL King under the Mountain
 1 FAMC @F27@
+1 FAMS @Fdc11da30a1@
 0 @I6bc3a121be@ INDI
 1 NAME Kíli
 1 SEX M
@@ -684,4 +685,16 @@
 1 CHIL @I79fe963d52@
 0 @SUBM@ SUBM
 1 NAME root
+0 @I4b8dac6b66@ INDI
+1 NAME Durin VII
+1 SEX M
+1 NATI dwarf
+1 FAMC @Fdc11da30a1@
+0 @Iebe104e51c@ INDI
+1 NAME Narvi
+1 SEX M
+1 NATI dwarf
+0 @Fdc11da30a1@ FAM
+1 HUSB @I963039cb24@
+1 CHIL @I4b8dac6b66@
 0 TRLR
